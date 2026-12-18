@@ -69,7 +69,7 @@ docstring-code-format = true
 [dependency-groups]
 dev = [
     "faker>=40.21.0",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "psutil>=7.1.2",
     "pyright>=1.1.408",
     "pytest>=9.0.3",
